@@ -1,0 +1,28 @@
+/* Global Styles */
+body { background-color: #f4f7f6; font-family: 'Open Sans', sans-serif; margin: 0; }
+
+/* Login Page Styles */
+.login-panel { background: white; padding: 40px; border-radius: 5px; box-shadow: 0px 0px 15px rgba(0,0,0,0.1); width: 100%; max-width: 400px; text-align: center; margin: 100px auto; }
+.btn-login { background-color: #ed5565; border: none; color: white; padding: 10px 25px; border-radius: 3px; }
+
+/* Sidebar Styles */
+.sidebar { width: 250px; height: 100vh; background: #2b2b2b; position: fixed; color: white; overflow-y: auto; }
+.sidebar h2 { background: #c0392b; padding: 20px; font-size: 18px; margin: 0; text-align: center; text-transform: uppercase; }
+.sidebar a { padding: 15px 25px; display: block; color: #adb5bd; text-decoration: none; border-bottom: 1px solid #3d3d3d; cursor: pointer; }
+.sidebar a:hover { background: #3d3d3d; color: white; }
+
+/* Sub-menu Styles */
+.sub-menu { display: none; list-style: none; padding: 0; background: #1e1e1e; }
+.sub-menu li a { padding: 10px 40px; font-size: 13px; border: none; }
+.sub-menu li a:hover { color: #fff; background: #2b2b2b; }
+
+/* Main Content Area */
+.main { margin-left: 250px; padding: 20px; }
+.top-bar { background: white; padding: 15px 20px; margin-bottom: 20px; border-radius: 5px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); }
+
+/* Stats Cards */
+.stat-card { border-radius: 4px; color: white; padding: 20px; display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; }
+.bg-purple { background: #a569bd; }
+.bg-orange { background: #e67e22; }
+.bg-blue { background: #5dade2; }
+.bg-green { background: #58d68d; }
